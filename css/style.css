@@ -47,8 +47,9 @@ h3 {
   line-height: 1.5;
 }
 
+/* 修正：本文の下の余白 */
 p {
-  margin: 0 0 16px;
+  margin: 0 0 20px;
 }
 
 ul,
@@ -61,17 +62,19 @@ li {
   margin-bottom: 10px;
 }
 
+/* 修正：アプリ画面の前後の余白 */
 .app-screen {
   display: block;
 
   width: min(100%, 300px);
   height: auto;
 
-  margin: 24px auto 32px;
+  margin: 20px auto 40px;
 }
 
+/* 修正：図解画像の前後の余白 */
 figure {
-  margin: 32px 0;
+  margin: 20px 0 40px;
 }
 
 .figure-image {
@@ -81,14 +84,24 @@ figure {
   margin: 0 auto;
 }
 
+/* 修正：キャプションと画像の間隔 */
 figcaption {
-  margin-bottom: 12px;
+  margin: 0 0 10px;
 
   font-size: 30px;
   font-weight: bold;
   line-height: 1.5;
 
   text-align: center;
+}
+
+/* 追加：架空アプリの画面とキャプション */
+.screen-figure {
+  margin: 20px 0 40px;
+}
+
+.screen-figure .app-screen {
+  margin: 0 auto;
 }
 
 .point-box {
